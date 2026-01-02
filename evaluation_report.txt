@@ -1,0 +1,25 @@
+
+================================================================================
+FETAL BIOMETRY LANDMARK DETECTION - EVALUATION REPORT
+================================================================================
+
+MODEL INFORMATION:
+------------------
+Architecture: Hybrid U-Net (Heatmap + Direct Coordinate Regression)
+Parameters: 31,043,716
+Training Epoch: 10
+Image Size: 256x256
+
+DATASET:
+--------
+Test Samples: 125
+Landmarks per Image: 4 (2 OFD + 2 BPD)
+
+PERFORMANCE METRICS:
+--------------------
+Mean Pixel Error:       34.40 ± 31.49 px
+Median Pixel Error:     23.80 px
+Min Error:              0.48 px
+Max Error:              191.08 px
+
+
